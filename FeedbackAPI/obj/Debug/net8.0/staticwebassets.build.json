@@ -1,0 +1,1773 @@
+{
+  "Version": 1,
+  "Hash": "XZKHunk/FUUmIJT0cK+kabHcTAsavVFTovTMexAxoLk=",
+  "Source": "FeedbackAPI",
+  "BasePath": "_content/FeedbackAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "FeedbackAPI\\wwwroot",
+      "Source": "FeedbackAPI",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1giciabx0r",
+      "Integrity": "YZKYMMZQsdlTzQ5KsIk428l7YmwtF8THHZZDXUApLk8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\4d57f103-1550-4962-8166-24133f5ced6c_test.png.jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/4d57f103-1550-4962-8166-24133f5ced6c_test.png#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lmbz580ca7",
+      "Integrity": "Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\4d57f103-1550-4962-8166-24133f5ced6c_test.png.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.jpg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nyn8xubo5g",
+      "Integrity": "sSucqbrHH6P/3TjdHP8ZOp6Naftu/XTcGlcxDGNXC0s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lmbz580ca7",
+      "Integrity": "Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "iy0kwp6qhn",
+      "Integrity": "2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5)#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lmbz580ca7",
+      "Integrity": "Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5wue1bguy2",
+      "Integrity": "5cDvl7sSU6QyQWzv1BZfDKf+doz5mrDHH7iAlcwJf30=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5)#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lmbz580ca7",
+      "Integrity": "Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hcexg7d73u",
+      "Integrity": "4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4)#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nh220fo3zs",
+      "Integrity": "G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nh220fo3zs",
+      "Integrity": "G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.jpeg",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lmbz580ca7",
+      "Integrity": "Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Comcast_Advertising_logo 1 (1).png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/Comcast_Advertising_logo 1 (1)#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hcexg7d73u",
+      "Integrity": "4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\Comcast_Advertising_logo 1 (1).png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Comcast_Advertising_logo 1.png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/Comcast_Advertising_logo 1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hcexg7d73u",
+      "Integrity": "4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\Comcast_Advertising_logo 1.png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hcexg7d73u",
+      "Integrity": "4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Feedback Popup.png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/Feedback Popup#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "iy0kwp6qhn",
+      "Integrity": "2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\Feedback Popup.png"
+    },
+    {
+      "Identity": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Home Page - Admin View (1).png",
+      "SourceId": "FeedbackAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\",
+      "BasePath": "_content/FeedbackAPI",
+      "RelativePath": "screenshots/Home Page - Admin View (1)#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nh220fo3zs",
+      "Integrity": "G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\screenshots\\Home Page - Admin View (1).png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "screenshots/2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.1giciabx0r.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "86067"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZKYMMZQsdlTzQ5KsIk428l7YmwtF8THHZZDXUApLk8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 12:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1giciabx0r"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YZKYMMZQsdlTzQ5KsIk428l7YmwtF8THHZZDXUApLk8="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\2803205e-9617-444b-b389-51778bce0940_Screenshot_16-9-2025_222434_localhost.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "86067"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZKYMMZQsdlTzQ5KsIk428l7YmwtF8THHZZDXUApLk8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 12:19:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YZKYMMZQsdlTzQ5KsIk428l7YmwtF8THHZZDXUApLk8="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/4d57f103-1550-4962-8166-24133f5ced6c_test.png.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\4d57f103-1550-4962-8166-24133f5ced6c_test.png.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:04:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/4d57f103-1550-4962-8166-24133f5ced6c_test.png.lmbz580ca7.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\4d57f103-1550-4962-8166-24133f5ced6c_test.png.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:04:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lmbz580ca7"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/4d57f103-1550-4962-8166-24133f5ced6c_test.png.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.jpg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "56214"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sSucqbrHH6P/3TjdHP8ZOp6Naftu/XTcGlcxDGNXC0s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:00:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sSucqbrHH6P/3TjdHP8ZOp6Naftu/XTcGlcxDGNXC0s="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.nyn8xubo5g.jpg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "56214"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sSucqbrHH6P/3TjdHP8ZOp6Naftu/XTcGlcxDGNXC0s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:00:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nyn8xubo5g"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/5cbfe8a3-b2b2-4e09-a472-99621dc40f0a_leaf.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sSucqbrHH6P/3TjdHP8ZOp6Naftu/XTcGlcxDGNXC0s="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:34:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.lmbz580ca7.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:34:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lmbz580ca7"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.iy0kwp6qhn.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "114522"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 11:14:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "iy0kwp6qhn"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\78dfee3e-3d50-4fc5-87f3-8d6f47233e90_Feedback_Popup.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "114522"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 28 Aug 2025 11:14:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 17:29:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).lmbz580ca7.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 17:29:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lmbz580ca7"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/8c2b5d68-5c7b-4640-8919-ebb52dd7ef12_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.5wue1bguy2.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172001"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5cDvl7sSU6QyQWzv1BZfDKf+doz5mrDHH7iAlcwJf30=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Aug 2025 11:43:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5wue1bguy2"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5cDvl7sSU6QyQWzv1BZfDKf+doz5mrDHH7iAlcwJf30="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\8ea79655-4d8a-4d77-a70a-68e0139aff4b_Screenshot_22-8-2025_171254_localhost.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172001"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5cDvl7sSU6QyQWzv1BZfDKf+doz5mrDHH7iAlcwJf30=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Aug 2025 11:43:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5cDvl7sSU6QyQWzv1BZfDKf+doz5mrDHH7iAlcwJf30="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 11:33:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).lmbz580ca7.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 19 Sep 2025 11:33:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lmbz580ca7"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/9336da4c-4c8a-4d1c-81fa-43c4dec40d6a_7193e6cc-4bd2-442e-be8f-ae5224eb31f4_test.png_(5).jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.hcexg7d73u.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 14:31:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hcexg7d73u"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\a3946c23-b321-435d-8a94-46a41d39d04d_Comcast_Advertising_logo_1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 14:31:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).nh220fo3zs.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Sep 2025 12:47:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nh220fo3zs"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\a3bd7d0d-1c88-4bb2-8c9b-e933654606f0_bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1)_(4).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 10 Sep 2025 12:47:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).nh220fo3zs.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 16:28:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nh220fo3zs"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\bfe93eca-5a83-4065-b6d6-d05f1e6e652d_Home_Page_-_Admin_View_(1).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 16:28:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:26:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.lmbz580ca7.jpeg",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "148279"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 15:26:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lmbz580ca7"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/cfcf17f1-20ae-458c-8912-3dd6997f8c52_test.png.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y5WQz0x9MI7BJRDNMbeJ9mq17gAB+Em1KyYaB4E0U1k="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Comcast_Advertising_logo 1 (1).hcexg7d73u.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Comcast_Advertising_logo 1 (1).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 07:29:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hcexg7d73u"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/Comcast_Advertising_logo 1 (1).png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Comcast_Advertising_logo 1 (1).png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Comcast_Advertising_logo 1 (1).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 07:29:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Comcast_Advertising_logo 1.hcexg7d73u.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Comcast_Advertising_logo 1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Aug 2025 09:56:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hcexg7d73u"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/Comcast_Advertising_logo 1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Comcast_Advertising_logo 1.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Comcast_Advertising_logo 1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Aug 2025 09:56:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.hcexg7d73u.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Aug 2025 11:57:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hcexg7d73u"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\f674d5e8-5dc4-4eb4-b6e5-1de19f65fd77_Comcast_Advertising_logo 1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 08 Aug 2025 11:57:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eIuMPBZtRk+9IQrjqG7ZsORR9W67hXL5dvU+eqh/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Feedback Popup.iy0kwp6qhn.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Feedback Popup.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "114522"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 14:51:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "iy0kwp6qhn"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/Feedback Popup.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Feedback Popup.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Feedback Popup.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "114522"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 24 Aug 2025 14:51:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2kV2i+QahbE7aFrhqkXYQdaw+BR40JQMlLN6cgdQPfE="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Home Page - Admin View (1).nh220fo3zs.png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Home Page - Admin View (1).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 21 Aug 2025 06:28:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nh220fo3zs"
+        },
+        {
+          "Name": "label",
+          "Value": "screenshots/Home Page - Admin View (1).png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM="
+        }
+      ]
+    },
+    {
+      "Route": "screenshots/Home Page - Admin View (1).png",
+      "AssetFile": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\wwwroot\\screenshots\\Home Page - Admin View (1).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 21 Aug 2025 06:28:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G1Uo+et/X6V600x0DNjaovvgirxGl4YXPW7E83mN1DM="
+        }
+      ]
+    }
+  ]
+}

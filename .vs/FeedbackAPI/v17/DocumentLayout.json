@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7AE097-17B6-4157-872E-FB88B6B46449}|FeedbackAPI\\FeedbackAPI.csproj|c:\\users\\2064646\\source\\repos\\feedbackapi\\feedbackapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7AE097-17B6-4157-872E-FB88B6B46449}|FeedbackAPI\\FeedbackAPI.csproj|solutionrelative:feedbackapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7AE097-17B6-4157-872E-FB88B6B46449}|FeedbackAPI\\FeedbackAPI.csproj|c:\\users\\2064646\\source\\repos\\feedbackapi\\feedbackapi\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F7AE097-17B6-4157-872E-FB88B6B46449}|FeedbackAPI\\FeedbackAPI.csproj|solutionrelative:feedbackapi\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FeedbackAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\Program.cs",
+              "RelativeToolTip": "FeedbackAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:00:11.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "FeedbackAPI\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\2064646\\source\\repos\\FeedbackAPI\\FeedbackAPI\\Models\\Users.cs",
+              "RelativeToolTip": "FeedbackAPI\\Models\\Users.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:57:15.758Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 84,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
